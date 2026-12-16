@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**richarddev-hub/richarddev-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Favour! 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Aspiring Software Developer | UI/UX Designer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Science student passionate about technology, creativity, and building digital solutions that solve real-world problems.
+
+### About Me
+
+- Studying Computer Science.
+- Interested in UI/UX Design.
+- Learning Web Development.
+- Exploring Cybersecurity.
+- Constantly learning and improving my technical skills.
+- Interested in building user-friendly digital products.
+
+### Technologies I'm Learning
+
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+- Figma
+
+### My Goals
+
+- Become a skilled software developer.
+- Build practical and meaningful projects.
+- Improve my programming skills.
+- Develop my cybersecurity knowledge.
+- Collaborate with other developers.
+
+### Let's Connect
+
+- GitHub: https://github.com/richarddev-hub
+
+---
+
+✨ *Learning, building, and growing one project at a time.*
