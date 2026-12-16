@@ -1,7 +1,7 @@
 
-# Hi there, I'm Favour! 👋
+# Hi there, I'm Richard! 
 
-### Computer Science Student | Aspiring Software Developer | UI/UX Designer
+### Computer Science Student | Aspiring Software Developer 
 
 Welcome to my GitHub profile!
 
@@ -10,20 +10,16 @@ I'm a Computer Science student passionate about technology, creativity, and buil
 ### About Me
 
 - Studying Computer Science.
-- Interested in UI/UX Design.
 - Learning Web Development.
 - Exploring Cybersecurity.
 - Constantly learning and improving my technical skills.
 - Interested in building user-friendly digital products.
-
 ### Technologies I'm Learning
 
 - HTML
 - CSS
 - JavaScript
 - Git and GitHub
-- Figma
-
 ### My Goals
 
 - Become a skilled software developer.
